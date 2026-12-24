@@ -1,2 +1,50 @@
-﻿* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body, #root { height: 100%; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; }
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #070b14;
+  --panel: #0f172a;
+  --panel-2: #131f38;
+  --border: rgba(148, 163, 184, 0.22);
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --bot-bg: #16223b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #eef2ff;
+  --panel: #ffffff;
+  --panel-2: #f8fafc;
+  --border: rgba(15, 23, 42, 0.14);
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --bot-bg: #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+.app-shell { min-height: 100%; display: flex; justify-content: center; padding: 18px; }
+.chat-container { width: 100%; max-width: 880px; height: calc(100vh - 36px); display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
+.chat-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; background: var(--panel-2); border-bottom: 1px solid var(--border); }
+.header-left { display: flex; align-items: center; gap: 12px; }
+.header-actions { display: flex; gap: 8px; }
+.bot-avatar { width: 40px; height: 40px; border-radius: 12px; object-fit: cover; }
+.chat-header h1 { margin: 0; font-size: 1rem; }
+.status-text { margin: 2px 0 0; font-size: 0.78rem; color: #22c55e; }
+.clear-btn, .copy-btn, .chat-input-bar button { border: 1px solid var(--border); border-radius: 10px; background: transparent; color: var(--text); cursor: pointer; padding: 8px 12px; }
+.chat-messages { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.message-row { display: flex; }
+.message-row.user { justify-content: flex-end; }
+.message-row.assistant { justify-content: flex-start; }
+.message-bubble { max-width: 78%; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border); white-space: pre-wrap; }
+.message-row.user .message-bubble { background: var(--accent); color: #fff; }
+.message-row.assistant .message-bubble { background: var(--bot-bg); }
+.copy-btn { margin-top: 8px; padding: 4px 10px; font-size: 0.75rem; color: var(--muted); }
+.chat-input-bar { display: flex; gap: 10px; padding: 14px 16px; background: var(--panel-2); border-top: 1px solid var(--border); }
+.chat-input-bar input { flex: 1; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+.chat-input-bar button { background: var(--accent); color: #fff; border-color: transparent; padding: 0 20px; }
+.chat-input-bar button:hover:not(:disabled) { background: var(--accent-hover); }
