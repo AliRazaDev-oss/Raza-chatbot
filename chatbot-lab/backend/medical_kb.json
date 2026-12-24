@@ -1,0 +1,122 @@
+[
+  {
+    "category": "store_info",
+    "question": "store timings kya hain",
+    "keywords": "timings hours open close timing waqt kab khulta band",
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "store_info",
+    "question": "sunday ko store khula hota hai",
+    "keywords": "sunday itwar weekend holiday open close",
+    "answer": "Ji haan, Sunday ko bhi store subah 10:00 AM se raat 10:00 PM tak khula hota hai."
+  },
+  {
+    "category": "delivery",
+    "question": "home delivery hoti hai",
+    "keywords": "delivery home deliver rider charges",
+    "answer": "Ji haan, home delivery available hai. Standard delivery charges aapke area ke mutabiq hote hain."
+  },
+  {
+    "category": "delivery",
+    "question": "delivery kitni der mein aati hai",
+    "keywords": "delivery time duration kitni der jaldi fast",
+    "answer": "Aam taur par 30 se 60 minute ke andar medicine deliver ho jati hai, traffic aur area ke mutabiq waqt thora kam ya zyada ho sakta hai."
+  },
+  {
+    "category": "delivery",
+    "question": "free delivery kitne order par hai",
+    "keywords": "free delivery minimum order amount charges",
+    "answer": "Rs. 1,500 ya us se zyada ke order par selected areas mein free delivery available hai."
+  },
+  {
+    "category": "payment",
+    "question": "payment kaise kar sakte hain",
+    "keywords": "payment pay cash card online easypaisa jazzcash",
+    "answer": "Aap Cash on Delivery, Debit/Credit Card, JazzCash, Easypaisa aur bank transfer se payment kar sakte hain."
+  },
+  {
+    "category": "prescription",
+    "question": "prescription ke baghair medicine milegi",
+    "keywords": "prescription parchi doctor otc antibiotic",
+    "answer": "OTC items baghair prescription mil sakte hain, lekin antibiotics aur controlled medicines ke liye valid prescription zaroori hai."
+  },
+  {
+    "category": "returns",
+    "question": "medicine return ya exchange policy kya hai",
+    "keywords": "return exchange wapsi refund expiry",
+    "answer": "Unopened aur non-refrigerated medicines receipt ke sath 24 hours mein check ki ja sakti hain; cold-chain aur open packs return nahi hotay."
+  },
+  {
+    "category": "discount",
+    "question": "discount milta hai",
+    "keywords": "discount off sasti sale offer concession",
+    "answer": "Ji haan, selected medicines aur monthly chronic-care orders par munasib discount diya jata hai."
+  },
+  {
+    "category": "cold_chain",
+    "question": "insulin aur vaccines kaise deliver hoti hain",
+    "keywords": "insulin vaccine fridge cold chain ice pack",
+    "answer": "Insulin aur cold-chain items insulated ice pack ke sath deliver ki jati hain taake temperature mehfooz rahe."
+  },
+  {
+    "category": "fever_pain",
+    "question": "bukhar aur sar dard ki medicine kya hai",
+    "keywords": "bukhar fever sar dard headache panadol paracetamol",
+    "answer": "Aam bukhar aur sar dard ke liye Paracetamol (jaise Panadol) istemal hoti hai. Sahi dose aur wajah ke liye doctor ya pharmacist se mashwara zaroor karein."
+  },
+  {
+    "category": "acidity",
+    "question": "tezabiyat ya jalan ki dawai kya hai",
+    "keywords": "tezabiyat acidity gas jalan heartburn omeprazole antacid",
+    "answer": "Tezabiyat aur gas ke liye antacid syrups ya Omeprazole/Esomeprazole jaisi medicines istemal hoti hain. Agar masla bar bar ho to doctor se check karwayein."
+  },
+  {
+    "category": "allergy",
+    "question": "nazla zukam ya allergy ki dawai",
+    "keywords": "nazla zukam flu allergy chheenk cetirizine loratadine",
+    "answer": "Allergy aur nazla-zukam ke liye antihistamines (jaise Cetirizine ya Loratadine) milti hain. Neend aane ya dusri dawaiyon ke sath reaction se bachne ke liye pharmacist se confirm karein."
+  },
+  {
+    "category": "ors_dehydration",
+    "question": "loose motion ya pani ki kami mein kya dein",
+    "keywords": "loose motion diarrhea dehydration ors namkol",
+    "answer": "Pani ki kami puri karne ke liye ORS (Namkol) sabse zaroori hai. Agar bukhar ya zyada kamzori ho to foran doctor se rabta karein."
+  },
+  {
+    "category": "bp_sugar",
+    "question": "blood pressure aur sugar check karte hain",
+    "keywords": "bp blood pressure sugar glucose test checkup",
+    "answer": "Ji haan, hamare counter par BP check aur random blood sugar test ki sahulat available hai."
+  },
+  {
+    "category": "baby_care",
+    "question": "baby diapers aur formula milk available hain",
+    "keywords": "baby diaper pampers formula milk lactogen cerelac",
+    "answer": "Ji haan, mukhtalif brands ke baby diapers, wipes, aur formula milk stock mein available hain. Stock confirm karne ke liye brand aur size bata dein."
+  },
+  {
+    "category": "first_aid",
+    "question": "first aid box aur bandages milte hain",
+    "keywords": "first aid bandage pyodine cotton antiseptic plaster",
+    "answer": "Ji haan, bandages, sterile gauze, pyodine, antiseptic cream aur ready-made first aid kits available hain."
+  },
+  {
+    "category": "vitamins",
+    "question": "multivitamins aur calcium tablets hain",
+    "keywords": "vitamin multivitamin calcium vitamin d zinc weakness",
+    "answer": "Ji haan, Vitamin D, Calcium, Zinc aur general multivitamins available hain. Umar aur zaroorat ke mutabiq pharmacist aapki madad kar sakta hai."
+  },
+  {
+    "category": "stock",
+    "question": "agar koi medicine na mile to order ho sakti hai",
+    "keywords": "out of stock unavailable order arrange manga",
+    "answer": "Ji haan, jo medicine stock mein na ho wo hum distributor se mangwa dete hain; aam taur par 1 se 2 working days lagte hain."
+  },
+  {
+    "category": "contact",
+    "question": "pharmacist se rabta kaise karein",
+    "keywords": "pharmacist contact phone whatsapp call number",
+    "answer": "Aap hamare store counter par directly aa sakte hain ya store ke official phone/WhatsApp number par prescription bhej kar pharmacist se baat kar sakte hain."
+  }
+]

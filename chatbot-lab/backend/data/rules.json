@@ -1,0 +1,14 @@
+﻿[
+  {
+    "keywords": ["hi", "hello", "salam", "assalam"],
+    "reply": "Wa Alaikum Assalam!Jan Main aapki kaise madad kar sakta hoon?"
+  },
+  {
+    "keywords": ["hours", "timing", "timings", "time"],
+    "reply": "Hamare timings Monday to Saturday, 9 AM se 9 PM tak hain."
+  },
+  {
+    "keywords": ["price", "rate", "fees"],
+    "reply": "Price details ke liye item ka naam bhejein."
+  }
+]

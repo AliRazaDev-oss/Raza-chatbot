@@ -1,0 +1,26 @@
+[
+  {
+    "category": "store_info",
+    "question": "store timings kya hain",
+    "keywords": "timings hours open close timing waqt",
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "delivery",
+    "question": "home delivery hoti hai",
+    "keywords": "delivery home deliver rider charges",
+    "answer": "Ji haan, home delivery available hai. Standard delivery charges aapke area ke mutabiq hote hain."
+  },
+  {
+    "category": "prescription",
+    "question": "prescription ke baghair medicine milegi",
+    "keywords": "prescription parchi doctor otc antibiotic",
+    "answer": "OTC items baghair prescription mil sakte hain, lekin antibiotics aur controlled medicines ke liye valid prescription zaroori hai."
+  },
+  {
+    "category": "returns",
+    "question": "medicine return ya exchange policy kya hai",
+    "keywords": "return exchange wapsi refund expiry",
+    "answer": "Unopened aur non-refrigerated medicines receipt ke sath 24 hours mein check ki ja sakti hain; cold-chain aur open packs return nahi hotay."
+  }
+]

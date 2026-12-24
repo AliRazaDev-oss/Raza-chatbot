@@ -1,0 +1,307 @@
+[
+  {
+    "category": "store_hours",
+    "question": "medical store kab khulta hai?",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "close"
+    ],
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "store_hours",
+    "question": "please medical store kab khulta hai?",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "close"
+    ],
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "store_hours",
+    "question": "bataiye medical store kab khulta hai?",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "close"
+    ],
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "store_hours",
+    "question": "kya medical store kab khulta hai?",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "close"
+    ],
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "store_hours",
+    "question": "mujhe batao medical store kab khulta hai?",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "close"
+    ],
+    "answer": "Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai."
+  },
+  {
+    "category": "delivery",
+    "question": "home delivery charges kya hain?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "charges"
+    ],
+    "answer": "Ji haan, home delivery available hai. Standard charges area ke mutabiq hotay hain."
+  },
+  {
+    "category": "delivery",
+    "question": "please home delivery charges kya hain?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "charges"
+    ],
+    "answer": "Ji haan, home delivery available hai. Standard charges area ke mutabiq hotay hain."
+  },
+  {
+    "category": "delivery",
+    "question": "bataiye home delivery charges kya hain?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "charges"
+    ],
+    "answer": "Ji haan, home delivery available hai. Standard charges area ke mutabiq hotay hain."
+  },
+  {
+    "category": "delivery",
+    "question": "kya home delivery charges kya hain?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "charges"
+    ],
+    "answer": "Ji haan, home delivery available hai. Standard charges area ke mutabiq hotay hain."
+  },
+  {
+    "category": "delivery",
+    "question": "mujhe batao home delivery charges kya hain?",
+    "keywords": [
+      "delivery",
+      "shipping",
+      "charges"
+    ],
+    "answer": "Ji haan, home delivery available hai. Standard charges area ke mutabiq hotay hain."
+  },
+  {
+    "category": "general_ai",
+    "question": "aap kya kar sakte hain?",
+    "keywords": [
+      "capabilities",
+      "help",
+      "ai"
+    ],
+    "answer": "Main medical store ki maloomat ke sath aam sawalat, study concepts aur basic coding mein madad kar sakta hoon."
+  },
+  {
+    "category": "general_ai",
+    "question": "please aap kya kar sakte hain?",
+    "keywords": [
+      "capabilities",
+      "help",
+      "ai"
+    ],
+    "answer": "Main medical store ki maloomat ke sath aam sawalat, study concepts aur basic coding mein madad kar sakta hoon."
+  },
+  {
+    "category": "general_ai",
+    "question": "bataiye aap kya kar sakte hain?",
+    "keywords": [
+      "capabilities",
+      "help",
+      "ai"
+    ],
+    "answer": "Main medical store ki maloomat ke sath aam sawalat, study concepts aur basic coding mein madad kar sakta hoon."
+  },
+  {
+    "category": "general_ai",
+    "question": "kya aap kya kar sakte hain?",
+    "keywords": [
+      "capabilities",
+      "help",
+      "ai"
+    ],
+    "answer": "Main medical store ki maloomat ke sath aam sawalat, study concepts aur basic coding mein madad kar sakta hoon."
+  },
+  {
+    "category": "general_ai",
+    "question": "mujhe batao aap kya kar sakte hain?",
+    "keywords": [
+      "capabilities",
+      "help",
+      "ai"
+    ],
+    "answer": "Main medical store ki maloomat ke sath aam sawalat, study concepts aur basic coding mein madad kar sakta hoon."
+  },
+  {
+    "category": "study_tips",
+    "question": "exam ki tayari kaise karein?",
+    "keywords": [
+      "study",
+      "exam",
+      "revision"
+    ],
+    "answer": "Active recall, short notes aur past questions se practice karein; har 45-50 minute baad 10 minute break lein."
+  },
+  {
+    "category": "study_tips",
+    "question": "please exam ki tayari kaise karein?",
+    "keywords": [
+      "study",
+      "exam",
+      "revision"
+    ],
+    "answer": "Active recall, short notes aur past questions se practice karein; har 45-50 minute baad 10 minute break lein."
+  },
+  {
+    "category": "study_tips",
+    "question": "bataiye exam ki tayari kaise karein?",
+    "keywords": [
+      "study",
+      "exam",
+      "revision"
+    ],
+    "answer": "Active recall, short notes aur past questions se practice karein; har 45-50 minute baad 10 minute break lein."
+  },
+  {
+    "category": "study_tips",
+    "question": "kya exam ki tayari kaise karein?",
+    "keywords": [
+      "study",
+      "exam",
+      "revision"
+    ],
+    "answer": "Active recall, short notes aur past questions se practice karein; har 45-50 minute baad 10 minute break lein."
+  },
+  {
+    "category": "study_tips",
+    "question": "mujhe batao exam ki tayari kaise karein?",
+    "keywords": [
+      "study",
+      "exam",
+      "revision"
+    ],
+    "answer": "Active recall, short notes aur past questions se practice karein; har 45-50 minute baad 10 minute break lein."
+  },
+  {
+    "category": "coding_fastapi",
+    "question": "fastapi kya hai?",
+    "keywords": [
+      "fastapi",
+      "python",
+      "api"
+    ],
+    "answer": "FastAPI Python ka tez modern web framework hai jo type hints aur automatic OpenAPI docs ke sath REST APIs banata hai."
+  },
+  {
+    "category": "coding_fastapi",
+    "question": "please fastapi kya hai?",
+    "keywords": [
+      "fastapi",
+      "python",
+      "api"
+    ],
+    "answer": "FastAPI Python ka tez modern web framework hai jo type hints aur automatic OpenAPI docs ke sath REST APIs banata hai."
+  },
+  {
+    "category": "coding_fastapi",
+    "question": "bataiye fastapi kya hai?",
+    "keywords": [
+      "fastapi",
+      "python",
+      "api"
+    ],
+    "answer": "FastAPI Python ka tez modern web framework hai jo type hints aur automatic OpenAPI docs ke sath REST APIs banata hai."
+  },
+  {
+    "category": "coding_fastapi",
+    "question": "kya fastapi kya hai?",
+    "keywords": [
+      "fastapi",
+      "python",
+      "api"
+    ],
+    "answer": "FastAPI Python ka tez modern web framework hai jo type hints aur automatic OpenAPI docs ke sath REST APIs banata hai."
+  },
+  {
+    "category": "coding_fastapi",
+    "question": "mujhe batao fastapi kya hai?",
+    "keywords": [
+      "fastapi",
+      "python",
+      "api"
+    ],
+    "answer": "FastAPI Python ka tez modern web framework hai jo type hints aur automatic OpenAPI docs ke sath REST APIs banata hai."
+  },
+  {
+    "category": "nursing_basics",
+    "question": "infection control kyun zaroori hai?",
+    "keywords": [
+      "infection",
+      "hygiene",
+      "handwashing"
+    ],
+    "answer": "Hand hygiene aur sterile technique cross-contamination aur hospital-acquired infections ko roktay hain."
+  },
+  {
+    "category": "nursing_basics",
+    "question": "please infection control kyun zaroori hai?",
+    "keywords": [
+      "infection",
+      "hygiene",
+      "handwashing"
+    ],
+    "answer": "Hand hygiene aur sterile technique cross-contamination aur hospital-acquired infections ko roktay hain."
+  },
+  {
+    "category": "nursing_basics",
+    "question": "bataiye infection control kyun zaroori hai?",
+    "keywords": [
+      "infection",
+      "hygiene",
+      "handwashing"
+    ],
+    "answer": "Hand hygiene aur sterile technique cross-contamination aur hospital-acquired infections ko roktay hain."
+  },
+  {
+    "category": "nursing_basics",
+    "question": "kya infection control kyun zaroori hai?",
+    "keywords": [
+      "infection",
+      "hygiene",
+      "handwashing"
+    ],
+    "answer": "Hand hygiene aur sterile technique cross-contamination aur hospital-acquired infections ko roktay hain."
+  },
+  {
+    "category": "nursing_basics",
+    "question": "mujhe batao infection control kyun zaroori hai?",
+    "keywords": [
+      "infection",
+      "hygiene",
+      "handwashing"
+    ],
+    "answer": "Hand hygiene aur sterile technique cross-contamination aur hospital-acquired infections ko roktay hain."
+  }
+]

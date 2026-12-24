@@ -1,0 +1,11 @@
+category,question,keywords,answer
+store_info,store timings kya hain,timings hours open close timing waqt kab khulta band,Hamara medical store rozana subah 9:00 AM se raat 11:30 PM tak khula rehta hai.
+store_info,sunday ko store khula hota hai,sunday itwar weekend holiday open close,Ji haan Sunday ko bhi store subah 10:00 AM se raat 10:00 PM tak khula hota hai.
+delivery,home delivery hoti hai,delivery home deliver rider charges,Ji haan home delivery available hai. Standard delivery charges aapke area ke mutabiq hote hain.
+delivery,delivery kitni der mein aati hai,delivery time duration kitni der jaldi fast,Aam taur par 30 se 60 minute ke andar medicine deliver ho jati hai.
+payment,payment kaise kar sakte hain,payment pay cash card online easypaisa jazzcash,Aap Cash on Delivery Card JazzCash Easypaisa aur bank transfer se payment kar sakte hain.
+prescription,prescription ke baghair medicine milegi,prescription parchi doctor otc antibiotic,OTC items baghair prescription mil sakte hain lekin antibiotics ke liye valid prescription zaroori hai.
+returns,medicine return ya exchange policy kya hai,return exchange wapsi refund expiry,Unopened aur non-refrigerated medicines receipt ke sath 24 hours mein check ki ja sakti hain.
+discount,discount milta hai,discount off sasti sale offer concession,Ji haan selected medicines aur monthly chronic-care orders par munasib discount diya jata hai.
+cold_chain,insulin aur vaccines kaise deliver hoti hain,insulin vaccine fridge cold chain ice pack,Insulin aur cold-chain items insulated ice pack ke sath deliver ki jati hain.
+fever_pain,bukhar aur sar dard ki medicine kya hai,bukhar fever sar dard headache panadol paracetamol,Aam bukhar aur sar dard ke liye Paracetamol istemal hoti hai. Sahi dose ke liye doctor ya pharmacist se mashwara karein.
